@@ -49,7 +49,14 @@ nav a:hover { color: var(--ink); text-decoration: underline; }
 .hero h1 { font-size: clamp(40px, 7vw, 76px); max-width: 14ch; }
 .lede { font-size: clamp(19px, 2.2vw, 23px); color: var(--muted); max-width: 46ch; margin-top: 22px; }
 
-.product { display: grid; grid-template-columns: minmax(200px, 320px) 1fr; gap: 56px; align-items: center; padding-top: 72px; padding-bottom: 72px; background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+/* Pictures alternate down the page: logo right, the table left, Saffron Sifu right. */
+.table { display: grid; grid-template-columns: minmax(240px, 440px) 1fr; gap: 56px; align-items: center; padding-top: 72px; padding-bottom: 72px; background: var(--band); }
+.table-art { width: 100%; height: auto; display: block; mix-blend-mode: multiply; }
+.table h2 { font-size: clamp(30px, 4vw, 42px); margin-bottom: 16px; max-width: 18ch; }
+.table-text p { max-width: var(--measure); }
+.table-text p:last-child { margin-bottom: 0; }
+
+.product { display: grid; grid-template-columns: 1fr minmax(200px, 320px); gap: 56px; align-items: center; padding-top: 72px; padding-bottom: 72px; background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .product-art img { width: 100%; height: auto; display: block; }
 .product h2 { font-size: clamp(32px, 4.4vw, 46px); margin-bottom: 14px; }
 .product-text > p, .product-text li { max-width: var(--measure); }
@@ -85,6 +92,9 @@ footer p { margin: 0; }
   .hero-logo { max-width: 300px; order: -1; }
   .wordmark { font-size: 25px; }
   .product { grid-template-columns: 1fr; gap: 20px; padding-top: 44px; padding-bottom: 48px; }
+  .product-art { order: -1; }
+  .table { grid-template-columns: 1fr; gap: 22px; padding-top: 44px; padding-bottom: 48px; }
+  .table-art { max-width: 300px; }
   .product-art { max-width: 200px; }
   .cols { grid-template-columns: 1fr; gap: 24px; }
   .contact { grid-template-columns: 1fr; gap: 2px 0; }
