@@ -1,32 +1,20 @@
-# www.humans-eat.com
+# Humans Eat, Inc.
 
-The company website of Humans Eat, Inc. Plain HTML and CSS, no build step. Served by GitHub Pages from the root of the `main` branch.
+The source of [www.humans-eat.com](https://www.humans-eat.com), the website of Humans Eat, Inc.
 
-## Files
+Humans Eat, Inc. makes software for people who cook. Our first product is [Saffron Sifu](https://www.saffronsifu.app), a recipe manager for iPhone, iPad and Mac.
 
-- `index.html`: the one page (what the company is, Saffron Sifu, creators, contact)
-- `privacy.html`: privacy note for this website only
-- `404.html`: shown by GitHub Pages for a missing page
-- `style.css`: all styling
-- `logo.png`: the company logo as supplied (1254 px, 3.3 MB; not used by the pages)
-- `logo-880.jpg`, `logo-180.png`, `logo-1200.jpg`: web copies made from it (home page, header and icon, link previews). Remake them with `sips` if `logo.png` changes
-- `CNAME`: tells GitHub Pages the site's address is `www.humans-eat.com`
+## Saffron Sifu
 
-The Saffron Sifu logo in the product section loads from `https://media.saffronsifu.app/brand/v2/`.
+- Keep every recipe you cook from in one place, wherever it came from: websites, videos, photos of a page, or your own notes.
+- The Sifu is help at hand when you ask for it. You are the chef.
+- Cook with the people you eat with: a shared household library, Circles with friends and neighbours, events and potlucks.
+- Creator Packs and Digital Cookbooks from the cooks and authors you already follow.
 
-## Publishing on GitHub Pages
+Saffron Sifu is in private beta on Apple's TestFlight.
 
-1. Create a repository (public, or private on a paid plan) and push this folder to `main`.
-2. Repository Settings › Pages: source "Deploy from a branch", branch `main`, folder `/ (root)`.
-3. At the domain registrar, add DNS records for humans-eat.com:
-   - `www` CNAME → `<github-user-or-org>.github.io`
-   - apex `@` A records → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
-     (so humans-eat.com without www redirects to www)
-4. Settings › Pages: confirm the custom domain reads `www.humans-eat.com`, wait for the DNS check, then tick "Enforce HTTPS".
+## This repository
 
-Check the four A-record addresses against GitHub's current documentation before entering them.
+A small static site: plain HTML and CSS, no build step, served by GitHub Pages.
 
-## Before publishing: confirm
-
-- A way to contact the company. The pages carry NO email address on purpose (owner 2026-12-12: not public). Decide between a contact form and a role address before or soon after publishing.
-- The Saffron Sifu privacy policy is reachable from saffronsifu.app (the privacy page here points to it).
+© 2026 Humans Eat, Inc. All rights reserved.
