@@ -50,7 +50,7 @@ nav a:hover { color: var(--ink); text-decoration: underline; }
 .lede { font-size: clamp(19px, 2.2vw, 23px); color: var(--muted); max-width: 46ch; margin-top: 22px; }
 
 /* Pictures alternate down the page: logo right, the table left, Saffron Sifu right. */
-.table { display: grid; grid-template-columns: minmax(240px, 440px) 1fr; gap: 48px; align-items: center; padding-top: 64px; padding-bottom: 64px; background: var(--band); }
+.table { display: grid; grid-template-columns: minmax(260px, 560px) 1fr; gap: 48px; align-items: center; padding-top: 64px; padding-bottom: 64px; background: var(--band); }
 .table-art { width: 100%; height: auto; display: block; mix-blend-mode: multiply; }
 /* The mirror of the hero: the same big headline, on the right. */
 .table h2 { font-size: clamp(38px, 6vw, 68px); margin-bottom: 22px; max-width: 13ch; }
@@ -96,7 +96,7 @@ footer p { margin: 0; }
   .product { grid-template-columns: 1fr; gap: 20px; padding-top: 44px; padding-bottom: 48px; }
   .product-art { order: -1; }
   .table { grid-template-columns: 1fr; gap: 22px; padding-top: 44px; padding-bottom: 48px; }
-  .table-art { max-width: 300px; }
+  .table-art { max-width: 360px; }
   .product-art { max-width: 260px; }
   .cols { grid-template-columns: 1fr; gap: 24px; }
   .contact { grid-template-columns: 1fr; gap: 2px 0; }
