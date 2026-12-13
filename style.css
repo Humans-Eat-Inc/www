@@ -1,3 +1,13 @@
+/* Caprasimo (SIL Open Font License), served from this site so no page calls a font service.
+   A soft, heavy old-style in the manner of the lettering on the logo's banner. */
+@font-face {
+  font-family: "Caprasimo";
+  src: url("/fonts/caprasimo-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --paper: #fbf8f2;
   --band: #f3ecdf;
@@ -26,10 +36,9 @@ a:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); outli
 
 .top, main > section, footer { padding-left: max(24px, calc((100vw - 1040px) / 2)); padding-right: max(24px, calc((100vw - 1040px) / 2)); }
 
-.top { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding-top: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
-.wordmark { display: inline-flex; align-items: center; gap: 10px; font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-size: 22px; font-weight: 700; color: var(--ink); text-decoration: none; }
-.wordmark img { mix-blend-mode: multiply; display: block; }
-.wordmark span { color: var(--muted); font-weight: 400; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding-top: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+.wordmark { font-family: "Caprasimo", "Cooper Black", "Cooper Std", "Iowan Old Style", Georgia, serif; font-size: 30px; font-weight: 400; line-height: 1; color: var(--ink); text-decoration: none; letter-spacing: 0.005em; }
+.wordmark span { color: var(--muted); }
 nav { display: flex; gap: 22px; flex-wrap: wrap; font-size: 15px; }
 nav a { color: var(--muted); text-decoration: none; }
 nav a:hover { color: var(--ink); text-decoration: underline; }
@@ -74,7 +83,7 @@ footer p { margin: 0; }
 @media (max-width: 760px) {
   .hero { padding-top: 40px; padding-bottom: 44px; grid-template-columns: 1fr; gap: 24px; }
   .hero-logo { max-width: 300px; order: -1; }
-  .wordmark img { width: 60px; height: 60px; }
+  .wordmark { font-size: 25px; }
   .product { grid-template-columns: 1fr; gap: 20px; padding-top: 44px; padding-bottom: 48px; }
   .product-art { max-width: 200px; }
   .cols { grid-template-columns: 1fr; gap: 24px; }
