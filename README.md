@@ -1,6 +1,6 @@
 # Humans Eat, Inc.
 
-The source of [www.humans-eat.com](https://www.humans-eat.com), the website of Humans Eat, Inc.
+The source of [humans-eat.com](https://humans-eat.com), the website of Humans Eat, Inc.
 
 Humans Eat, Inc. makes software for people who cook. Our first product is [Saffron Sifu](https://www.saffronsifu.app), a recipe manager for iPhone, iPad and Mac.
 
